@@ -1,0 +1,175 @@
+/* ProgressScreen.css */
+
+.progress-screen {
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.progress-title {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 1.5rem;
+}
+
+.overall-progress-card {
+  background: linear-gradient(to bottom right, rgb(99 102 241), rgb(147 51 234));
+  color: rgb(255 255 255);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.overall-label {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  opacity: 0.9;
+  margin-bottom: 0.5rem;
+}
+
+.overall-value {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.overall-bar {
+  width: 100%;
+  height: 0.75rem;
+  background-color: rgb(255 255 255 / 0.2);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.overall-fill {
+  height: 100%;
+  background-color: rgb(255 255 255);
+  border-radius: 9999px;
+  transition: all 0.15s ease-in-out;
+}
+
+.monthly-progress-card {
+  background-color: rgb(255 255 255);
+  border: 1px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.monthly-title {
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 1rem;
+}
+
+.monthly-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.monthly-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.monthly-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.monthly-label {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: rgb(75 85 99);
+}
+
+.monthly-value.jan {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(79 70 229);
+}
+
+.monthly-value.dec {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(34 197 94);
+}
+
+.monthly-bar {
+  width: 100%;
+  height: 0.5rem;
+  background-color: rgb(243 244 246);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.monthly-fill.jan {
+  height: 100%;
+  background-color: rgb(99 102 241);
+  border-radius: 9999px;
+}
+
+.monthly-fill.dec {
+  height: 100%;
+  background-color: rgb(34 197 94);
+  border-radius: 9999px;
+}
+
+.consistency-card {
+  background-color: rgb(255 255 255);
+  border: 1px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.consistency-title {
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 1rem;
+}
+
+.consistency-score {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.consistency-value {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  color: rgb(79 70 229);
+  margin-bottom: 0.5rem;
+}
+
+.consistency-out-of {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: rgb(75 85 99);
+}
+
+.consistency-message {
+  background-color: rgb(236 253 245);
+  border: 1px solid rgb(187 247 208);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.consistency-text {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(21 128 61);
+}

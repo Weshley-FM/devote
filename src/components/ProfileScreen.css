@@ -1,0 +1,148 @@
+/* ProfileScreen.css */
+
+.profile-screen {
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.profile-avatar {
+  width: 6rem;
+  height: 6rem;
+  background: linear-gradient(to bottom right, rgb(99 102 241), rgb(147 51 234));
+  border-radius: 9999px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(255 255 255);
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+}
+
+.profile-name {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 0.25rem;
+}
+
+.profile-email {
+  color: rgb(75 85 99);
+}
+
+.profile-badge {
+  margin-top: 0.75rem;
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background-color: rgb(238 242 255);
+  color: rgb(67 56 202);
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+.account-stats {
+  background-color: rgb(255 255 255);
+  border: 1px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.account-stats h3 {
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 1rem;
+}
+
+.stats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-label {
+  color: rgb(75 85 99);
+}
+
+.stat-value {
+  font-weight: 600;
+  color: rgb(17 24 39);
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: rgb(255 255 255);
+  border: 1px solid;
+  border-radius: 0.75rem;
+  transition: all 0.15s ease-in-out;
+}
+
+.menu-item:hover {
+  background-color: rgb(249 250 251);
+}
+
+.menu-item.danger {
+  border-color: rgb(254 226 226);
+}
+
+.menu-item.danger:hover {
+  background-color: rgb(254 242 242);
+}
+
+.menu-item:not(.danger) {
+  border-color: rgb(229 231 235);
+}
+
+.menu-label {
+  font-weight: 500;
+}
+
+.menu-label.danger {
+  color: rgb(220 38 38);
+}
+
+.menu-label:not(.danger) {
+  color: rgb(17 24 39);
+}
+
+.menu-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.menu-icon.danger {
+  color: rgb(248 113 113);
+}
+
+.menu-icon:not(.danger) {
+  color: rgb(156 163 175);
+}

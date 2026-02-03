@@ -1,0 +1,135 @@
+/* AchievementsScreen.css */
+
+.achievements-screen {
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.achievements-screen h1 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 1.5rem;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.achievement-card {
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.achievement-card.locked {
+  background-color: rgb(255 255 255);
+  border: 2px dashed rgb(209 213 219);
+  opacity: 0.5;
+}
+
+.achievement-card.completed {
+  border: 2px solid;
+}
+
+.achievement-card.completed.yellow {
+  background: linear-gradient(to bottom right, rgb(254 240 138), rgb(245 158 11));
+  border-color: rgb(245 158 11);
+}
+
+.achievement-card.completed.blue {
+  background: linear-gradient(to bottom right, rgb(219 234 254), rgb(147 197 253));
+  border-color: rgb(59 130 246);
+}
+
+.achievement-card.completed.green {
+  background: linear-gradient(to bottom right, rgb(236 253 245), rgb(34 197 94));
+  border-color: rgb(34 197 94);
+}
+
+.achievement-emoji {
+  font-size: 2rem;
+  line-height: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.achievement-title {
+  font-weight: 700;
+  color: rgb(17 24 39);
+}
+
+.achievement-status {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: rgb(75 85 99);
+  margin-top: 0.25rem;
+  text-transform: capitalize;
+}
+
+.recent-milestones {
+  background-color: rgb(255 255 255);
+  border: 1px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.recent-milestones h3 {
+  font-weight: 700;
+  color: rgb(17 24 39);
+  margin-bottom: 1rem;
+}
+
+.milestones-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.milestone-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+}
+
+.milestone-item.green {
+  background-color: rgb(236 253 245);
+  border: 1px solid rgb(187 247 208);
+}
+
+.milestone-item.blue {
+  background-color: rgb(239 246 255);
+  border: 1px solid rgb(191 219 254);
+}
+
+.milestone-icon {
+  color: rgb(34 197 94);
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.milestone-icon.blue {
+  color: rgb(59 130 246);
+}
+
+.milestone-content div:first-child {
+  font-weight: 600;
+  color: rgb(17 24 39);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.milestone-content div:last-child {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: rgb(75 85 99);
+}

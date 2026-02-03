@@ -1,0 +1,140 @@
+/* AddGoalModal.css */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgb(0 0 0);
+  opacity: 0.5;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-content {
+  background-color: rgb(255 255 255);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.modal-header h2 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  color: rgb(17 24 39);
+}
+
+.modal-close-btn {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.modal-close-btn:hover {
+  background-color: rgb(243 244 246);
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(55 65 81);
+  margin-bottom: 0.5rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgb(209 213 219);
+  border-radius: 0.75rem;
+  outline: none;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-input:focus {
+  border-color: transparent;
+  box-shadow: 0 0 0 2px rgb(99 102 241);
+}
+
+.form-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgb(209 213 219);
+  border-radius: 0.75rem;
+  outline: none;
+  resize: none;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-textarea:focus {
+  border-color: transparent;
+  box-shadow: 0 0 0 2px rgb(99 102 241);
+}
+
+.goal-type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.goal-type-btn {
+  padding: 0.75rem 1rem;
+  border: 2px solid;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: all 0.15s ease-in-out;
+}
+
+.goal-type-btn.short-term.selected {
+  border-color: rgb(79 70 229);
+  background-color: rgb(238 242 255);
+  color: rgb(67 56 202);
+}
+
+.goal-type-btn.long-term.selected {
+  border-color: rgb(79 70 229);
+  background-color: rgb(238 242 255);
+  color: rgb(67 56 202);
+}
+
+.goal-type-btn:not(.selected) {
+  border-color: rgb(209 213 219);
+  color: rgb(55 65 81);
+}
+
+.goal-type-btn:not(.selected):hover {
+  border-color: rgb(156 163 175);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: rgb(79 70 229);
+  color: rgb(255 255 255);
+  font-weight: 600;
+  border-radius: 0.75rem;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.submit-btn:hover {
+  background-color: rgb(67 56 202);
+}
